@@ -1,0 +1,25 @@
+# Welcome to the UOC-PRAC1-WebScrapping wiki!
+
+En aquí desenvoluparem la pràctica de Web Scrapping enfocada al mon del ticketing corresponent a l'assignatura de Tipologia i Cicle de Vida de les dades del Master de Data Science de la UOC.
+
+Els components del grup són els següents:
+
+-Mireia Mora
+
+-Jose A. Montero
+
+La llista de fitxers que component el repositori son:
+
+1) Codi Python (carpeta PythonCodes)
+
+•	Koobin_scrapper_functions.py : fitxer de python on estan recollides les funcions per extreure  i parsejar dades segons la tipologia d’events de qualsevol de les pàgines que es vulgui extreure informació. Es fa crida d’aquestes funcions desde els altres scripts python.
+•	Koobin_scrapper_prices.py : scrapper per a events de teatre, opera i basket (entorn de test de Koobin) de la plataforma Koobin.
+•	Janto_scrapper_prices.py : scrapper per a esdeveniments musical, Magia i Familiar de la plataforma Janto.
+•	Vivaticket_scrapper.py : scrapper per a events de opera de la plataforma italiana Vivaticket.
+
+
+2) Dataset (carpeta Dataset)
+
+•       Vivatickets_prices.csv : fitxer de dades extretes desde el portal de Viva Tickets.
+•       event_prices_janto_musical.csv : fitxer de dades extretes desde el portal de Janto.
+•       koobin_prices.csv : fitxer de dades extretes desde el portal de Koobin.
